@@ -1,3 +1,5 @@
 Welcome to the com.castsoftware.uc.PerlExternalLinks wiki!
 
-External linking between Perl and Shell and DB.
+Prerequisite:-
+
+For linking between Perl and shell, Perl and Shell existing extension need to install prior to use this.
