@@ -1,8 +1,8 @@
 Welcome to the Perl and Shell Linking wiki!
 
-Prerequisite:-
-![d<sqdd](https://github.com/CAST-Extend/com.castsoftware.labs.pl1.to.db2/blob/master/PL1_AU_content.png?raw=true)
-For linking between Perl and Shell, respective extensions need to be deployed prior to use this.
+Prerequisite:
+
+- For linking between Perl and Shell, respective extensions need to be deployed prior to use this.
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
